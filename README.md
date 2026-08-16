@@ -1,16 +1,18 @@
-# 📺 Alura Plus
+# Alura Plus
 
 Site promocional responsivo da **Alura Plus** — plataforma de cursos de tecnologia e idiomas — desenvolvido durante curso da [Alura](https://www.alura.com.br/).
 
 ---
 
-## 📸 Visão Geral
+## Visão Geral
 
 Landing page que apresenta os planos de assinatura da Alura Plus, incluindo o **Combo+** (Alura+ e Alura Língua), com seções que destacam compatibilidade de dispositivos, funcionalidades e informações de assinatura.
 
+[Acesse aqui o site](https://gustavolg95.github.io/site_alura_plus/)
+
 ---
 
-## ✨ Funcionalidades
+## Funcionalidades
 
 - Layout em grid de duas colunas para as seções de conteúdo
 - Design totalmente **responsivo** (adaptado para mobile, tablet e desktop)
@@ -21,29 +23,7 @@ Landing page que apresenta os planos de assinatura da Alura Plus, incluindo o **
 
 ---
 
-## 🗂️ Estrutura do Projeto
-
-```
-AluraPlus/
-│
-├── index.html          # Estrutura da página
-├── styles.css          # Estilos e responsividade
-│
-└── imagens/
-    ├── Background.png  # Imagem de fundo da seção principal
-    ├── Combo.png        # Logo do Combo+
-    ├── Plataformas.png  # Dispositivos com Alura+ aberto
-    ├── Telas.png        # Telas do Alura+ e Alura Língua
-    ├── Notebook.png     # Notebook com curso aberto
-    ├── Logo.png         # Logo da Alura+ (footer)
-    ├── tv.png           # Ícone de TV
-    ├── computador.png   # Ícone de computador
-    └── celular.png      # Ícone de celular/tablet
-```
-
----
-
-## 🎨 Design System
+## Design System
 
 As cores e fontes são gerenciadas via variáveis CSS:
 
@@ -58,15 +38,15 @@ As cores e fontes são gerenciadas via variáveis CSS:
 
 ---
 
-## 🛠️ Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
-- HTML5
-- CSS3 (Grid, Flexbox, variáveis CSS, media queries)
+- HTML
+- CSS (Grid, Flexbox, variáveis CSS, media queries)
 - Google Fonts (Inter)
 
 ---
 
-## 📱 Responsividade
+## Responsividade
 
 O layout se adapta em dois breakpoints:
 
@@ -75,7 +55,7 @@ O layout se adapta em dois breakpoints:
 
 ---
 
-## 🚀 Como Executar
+## Como Executar
 
 1. Clone o repositório:
    ```bash
@@ -85,3 +65,4 @@ O layout se adapta em dois breakpoints:
 2. Abra o arquivo `index.html` diretamente no navegador ou use o **Live Server** no VS Code.
 
 > Nenhuma dependência ou instalação necessária.
+
